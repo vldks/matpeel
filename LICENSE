@@ -1,0 +1,58 @@
+MATPEEL PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026-2027 Vladislav Kasatkin (vladkas.com). All Rights Reserved.
+Proprietary Software.
+
+This software, including all source code, compiled binaries, WebAssembly
+modules, WebGPU compute shaders, JavaScript/TypeScript bundles, build scripts,
+training pipelines, private internal documentation, and associated artifacts
+(collectively, the "Software"), is the exclusive proprietary intellectual
+property of Vladislav Kasatkin (vladkas.com). Unpublished source code, model
+weights, and internal engineering materials remain confidential.
+
+1. No License Granted (End-User Browser Exception):
+   No license, express or implied, by estoppel or otherwise, is granted to copy,
+   modify, merge, publish, distribute, sublicense, sell, rent, lease, publicly
+   display, or otherwise exploit the Software outside authorized domains and
+   systems explicitly owned and operated by Vladislav Kasatkin (vladkas.com).
+
+   Limited exception: ordinary end users visiting authorized `vladkas.com`
+   properties (including `https://vladkas.com/tool/remove-background/`) are
+   permitted automatic browser loading, local execution, and browser-managed
+   caching (such as `CacheStorage`) solely to use the service as intended,
+   including offline reuse within the same browser origin.
+
+2. Restrictions:
+   Without prior express written authorization from the copyright holder, you
+   may NOT:
+   (a) Copy, mirror, redistribute, or publish the Software to any package
+       registry (including npm, crates.io, or PyPI), CDN, or third-party host;
+   (b) Hotlink, embed, scrape, or invoke hosted `.wasm`, `.js`, or shader assets
+       from unauthorized origins;
+   (c) Reverse engineer, decompile, disassemble, deobfuscate, or extract
+       algorithms, internal model structures, or cryptographic keys from
+       compiled binaries, WebAssembly modules, or shaders (except to the
+       strictly non-waivable extent mandated by applicable law);
+   (d) Remove, alter, or obscure any copyright, license, or attribution notice.
+
+3. Public Documentation:
+   Public documentation files published in this repository are not confidential
+   and may be viewed and quoted briefly for factual reference or review with
+   attribution to Matpeel (`vladkas.com`). No rights are granted to republish
+   the full repository, create derivative documentation, or use these materials
+   to copy, redistribute, or imitate the Software or Weights.
+
+4. Third-Party Components:
+   Open-source third-party dependencies, base pretraining backbones, and
+   training datasets are governed solely by their respective licenses as listed
+   in `THIRD_PARTY_NOTICES.md`. No ownership is claimed over third-party
+   components, and nothing in this License restricts any rights granted to you
+   under those respective open-source licenses.
+
+5. Disclaimer and Limitation of Liability:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
+   PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH
+   THE SOFTWARE.
